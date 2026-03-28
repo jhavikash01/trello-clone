@@ -28,3 +28,5 @@ sequelize.sync({ alter: true })
     console.error('❌ DB error:', err.message);
     process.exit(1);
   });
+
+
